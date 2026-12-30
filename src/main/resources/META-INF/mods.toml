@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="madan"
+version="1.0.0"
+displayName="Magic Bullet Dealer"
+description='''Trieu hoi thuong nhan ma dan.'''

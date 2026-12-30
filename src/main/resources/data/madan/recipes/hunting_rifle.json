@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["  I"," R ","W  "],
+"key":{"I":{"item":"minecraft:iron_ingot"},"R":{"item":"minecraft:redstone"},"W":{"tag":"minecraft:planks"}},
+"result":{"item":"madan:hunting_rifle"}}

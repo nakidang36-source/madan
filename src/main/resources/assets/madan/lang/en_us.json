@@ -1,0 +1,13 @@
+{
+ "item.madan.hunting_rifle": "Súng Trường Triệu Hồi",
+ "item.madan.dealer_rifle": "Súng Của Thương Nhân",
+ "item.madan.cursed_rifle": "Súng Trường Bị Nguyền",
+ "item.madan.magic_bullet": "Đạn Ma Thuật",
+ "item.madan.devil_bullet": "Đạn Tất Sát",
+ "item.madan.bullet_12": "Viên Đạn Số 12",
+ "item.madan.ammo_box": "Hộp Đạn Bị Nguyền",
+ "entity.madan.dealer": "Thương Nhân Ma Đạn",
+ "effect.madan.cursed_bullet": "The Cursed Bullet",
+ "death.attack.madan.true_shot": "%1$s đã bị ma đạn xuyên qua",
+ "death.attack.madan.backfire": "%1$s đã bị ma đạn phản phệ"
+}
